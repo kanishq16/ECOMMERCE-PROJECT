@@ -14,3 +14,6 @@ understand the concept and write code.
 
 updated folder struture with frontened 
 and backend too. 
+
+frontned short completed 
+17:28

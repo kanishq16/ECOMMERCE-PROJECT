@@ -5,6 +5,13 @@ import Signup from "./pages/Signup";
 import ProductDetails from "./pages/ProductDetails";
 
 const router = createBrowserRouter([
-  {path}
+  {path: "/", element: <Home/> },
+  {path: "/login", element: <Login/>},
+  {path: "/signup", element: <Signup/>},
+  {path: "/product/:id", element: <ProductDetails/>},
 ]) 
+
+export default function App() {
+  return <RouterProvider router={router}/>; 
+}
 
