@@ -16,7 +16,8 @@ updated folder struture with frontened
 and backend too. 
 
 frontned short completed 
-30:05
+30:51
 
 
 now, we will make user authentication page. 
+make thunderclient link ready. 
